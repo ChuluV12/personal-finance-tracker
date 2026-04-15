@@ -1,0 +1,14 @@
+# Database file (generated at runtime)
+*.db
+
+# Generated data files
+data/mock_transactions.csv
+outputs/categorized_transactions.csv
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
